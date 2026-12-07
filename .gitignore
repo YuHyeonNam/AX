@@ -1,0 +1,36 @@
+# Runtime data, original articles, generated media and local engine settings
+/data/
+/output/
+/models/
+
+# Environments and downloaded dependencies
+.venv*/
+venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Credentials and machine-local settings
+.env
+.env.*
+!.env.example
+*credentials*.json
+*service-account*.json
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Local/editor/OS artifacts
+*.log
+*.sqlite3
+*.sqlite3-*
+*.db
+*.pid
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
